@@ -1,0 +1,7 @@
+5 prácticas de seguridad que deberían aplicarse en una plataforma digital comunitaria:
+
+-Validar usuarios registrados.
+-Moderar el contenido publicado.
+-Restringir permisos por roles.
+-Proteger la información de los reportes.
+-Mantener un registro de actividades.

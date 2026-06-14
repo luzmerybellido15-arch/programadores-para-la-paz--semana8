@@ -1,0 +1,10 @@
+1. ¿Qué información muestra cada comando?
+- El comando uname -a: me muestra la información técnica detallada del sistema donde estoy trabajando, en este caso es Linux con el resto de los detalles.
+- El comando whoami: me muestra como resultado "codespace" haciendo referencia al usuario predeterminado de GitHub Codespaces.
+
+2. ¿Por qué es útil conocer información del sistema cuando se administra un servidor?
+Es útil porque funciona como la ficha técnica del equipo. 
+Nos permite saber con total seguridad qué sistema operativo 
+y qué versión exacta estamos manejando para instalar programas compatibles, 
+y nos ayuda a verificar qué usuario está ejecutando las tareas para controlar los permisos 
+y no poner en peligro la seguridad del servidor.

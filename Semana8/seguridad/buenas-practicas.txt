@@ -1,0 +1,5 @@
+3 prácticas básicas de seguridad digital:
+
+-Verificar enlaces y correos electrónicos.
+-Realizar copias de seguridad.
+-Cerrar sesión en equipos compartidos.
